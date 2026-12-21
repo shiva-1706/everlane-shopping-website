@@ -6,7 +6,7 @@ A responsive, frontend-only shopping website demo built with **HTML, CSS and Jav
 
 After deploying with GitHub Pages, add your website URL here:
 
-`https://YOUR-GITHUB-USERNAME.github.io/everlane-market/`
+`[https://YOUR-GITHUB-USERNAME.github.io/everlane-market/](https://shiva-1706.github.io/everlane-shopping-website/)`
 
 ## Features
 
